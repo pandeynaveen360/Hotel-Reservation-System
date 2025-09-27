@@ -19,6 +19,7 @@ Welcome to the Hotel Reservation System, a Java-based application for managing h
 - Java Development Kit (JDK)
 - MySQL Database
 - MySQL Connector/J (Java)
+- JDBC
 
 ### Setup
 
